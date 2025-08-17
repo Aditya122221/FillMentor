@@ -1,4 +1,4 @@
-## 🎓 FillMentor
+## 📝 FillMentor
 
 
 * Developed a Chrome Extension that automates form filling and email drafting using a single user prompt.
